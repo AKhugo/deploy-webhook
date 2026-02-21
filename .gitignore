@@ -1,0 +1,8 @@
+.env
+node_modules
+.pnpm-store
+.turbo
+.npm
+.yarn
+.yarn-cache
+.pnpm-cache
