@@ -6,3 +6,5 @@ node_modules
 .yarn
 .yarn-cache
 .pnpm-cache
+
+server.main.ts

@@ -37,11 +37,11 @@ const REPOS: Record<string, RepoConfig> = {
         secret: GITHUB_SECRET_FRONT,
         branches: {
             test: {
-                script: '/home/campuspharma.org/test.campuspharma.org/deploy-front-staging.sh',
+                script: '[YOUR_TEST_FRONT_DEPLOY_SCRIPT]',
                 args: ['true'],
             },
             master: {
-                script: '/home/campuspharma.org/public_html/deploy-front-prod.sh',
+                script: '[YOUR_PROD_FRONT_DEPLOY_SCRIPT]',
                 args: [],
             },
         },
@@ -51,11 +51,11 @@ const REPOS: Record<string, RepoConfig> = {
         secret: GITHUB_SECRET_API,
         branches: {
             test: {
-                script: '/home/campuspharma/api-test.campuspharma.org/deploy-test.sh',
+                script: '[YOUR_TEST_API_DEPLOY_SCRIPT]',
                 args: ['true'],
             },
             main: {
-                script: '/home/campuspharma/api-v2.campuspharma.org/deploy-prod.sh',
+                script: '[YOUR_PROD_API_DEPLOY_SCRIPT]',
                 args: [],
             },
         },
